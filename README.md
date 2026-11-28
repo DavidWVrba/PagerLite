@@ -1,3 +1,5 @@
+![PagerLite banner showing a patrol report moving from the field to supervisor review](assets/readme-banner.jpg)
+
 # PagerLite
 
 A patrol incident triage prototype. Submit a fictional report, review the suggested priority, and approve the report. Amazon Bedrock suggests priorities and writes summaries. The supervisor makes the approval decision.
